@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=netrequester
+Exec=netrequester
+Icon=dev.atrevino.NetRequester
+Terminal=false
+Type=Application
+Categories=Utility;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true

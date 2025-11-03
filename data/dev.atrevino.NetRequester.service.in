@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=dev.atrevino.NetRequester
+Exec=@bindir@/netrequester --gapplication-service

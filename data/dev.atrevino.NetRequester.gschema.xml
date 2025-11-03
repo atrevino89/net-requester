@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="netrequester">
+	<schema id="dev.atrevino.NetRequester" path="/dev/atrevino/NetRequester/">
+	</schema>
+</schemalist>
